@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Premium predlozak za web stranicu kuce za odmor, hotela, vila i apartmana s galerijom, smjestajem, sadrzajima i upitom za rezervaciju.">
+    <title>Villa Aurora | Predlozak za smjestaj</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Villa Aurora pocetna">
+        <span class="brand-mark">VA</span>
+        <span>
+          <strong>Villa Aurora</strong>
+          <small>Boutique stay</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Otvori navigaciju" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="#smjestaj">Smjestaj</a>
+        <a href="#dozivljaj">Dozivljaj</a>
+        <a href="#galerija">Galerija</a>
+        <a href="#lokacija">Lokacija</a>
+        <a class="nav-cta" href="#rezervacija">Rezerviraj</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Boutique smjestaj s bazenom">
+        <picture>
+          <img src="assets/hero-villa.png" alt="Mediteranska vila s bazenom u zlatnom satu">
+        </picture>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Kuca za odmor, apartmani ili mali hotel</p>
+          <h1>Mirno mjesto za goste koji zele vise od nocenja.</h1>
+          <p class="hero-copy">Premium web predlozak za smjestaj koji prodaje atmosferu, povjerenje i direktne rezervacije bez nepotrebnog objasnjavanja.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#rezervacija">Posalji upit</a>
+            <a class="button ghost" href="#smjestaj">Pogledaj jedinice</a>
+          </div>
+        </div>
+        <form class="booking-strip" id="rezervacija" aria-label="Brzi upit za rezervaciju">
+          <label>
+            <span>Dolazak</span>
+            <input type="date" name="arrival">
+          </label>
+          <label>
+            <span>Odlazak</span>
+            <input type="date" name="departure">
+          </label>
+          <label>
+            <span>Gosti</span>
+            <select name="guests">
+              <option>2 gosta</option>
+              <option>3-4 gosta</option>
+              <option>5-6 gostiju</option>
+              <option>7+ gostiju</option>
+            </select>
+          </label>
+          <a class="button primary" href="mailto:booking@example.com?subject=Upit%20za%20rezervaciju">Provjeri termin</a>
+        </form>
+      </section>
+
+      <section class="trust-band" aria-label="Prednosti smjestaja">
+        <div>
+          <strong>4.9/5</strong>
+          <span>ocjena gostiju</span>
+        </div>
+        <div>
+          <strong>3 min</strong>
+          <span>do plaze ili centra</span>
+        </div>
+        <div>
+          <strong>Privatno</strong>
+          <span>bazen, parking, terasa</span>
+        </div>
+        <div>
+          <strong>Direktno</strong>
+          <span>bez provizije platformi</span>
+        </div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="section-copy">
+          <p class="eyebrow">Boutique hospitality predlozak</p>
+          <h2>Stranica napravljena za smjestaj koji se prodaje kroz osjecaj mjesta.</h2>
+        </div>
+        <p class="lead">Zamijenite naziv, slike, cijene i kontakt podatke te predlozak postaje web za vilu, apartmansku kucu, ruralni resort ili mali hotel. Sadrzaj je napisan neutralno i prodajno, s fokusom na iskustvo gosta i jasnu rezervaciju.</p>
+      </section>
+
+      <section class="section stay-section" id="smjestaj">
+        <div class="section-heading">
+          <p class="eyebrow">Smjestajne jedinice</p>
+          <h2>Odaberite format koji odgovara vasem objektu.</h2>
+        </div>
+        <div class="stay-grid">
+          <article class="stay-card featured">
+            <img src="assets/suite-interior.png" alt="Svijetli premium apartman s drvenim detaljima">
+            <div>
+              <p class="tag">Najtrazenije</p>
+              <h3>Deluxe suite s terasom</h3>
+              <p>Prostrana jedinica za parove ili obitelj, s dnevnim kutkom, velikim krevetom i pogledom prema vrtu.</p>
+              <dl>
+                <div><dt>Kapacitet</dt><dd>2-4 gosta</dd></div>
+                <div><dt>Velicina</dt><dd>42 m2</dd></div>
+                <div><dt>Od</dt><dd>150 EUR / noc</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="compact-card">
+            <span class="icon" aria-hidden="true">VL</span>
+            <h3>Cijela vila</h3>
+            <p>Idealno za grupe, obitelji i dulje boravke s potpunom privatnoscu.</p>
+            <strong>do 8 gostiju</strong>
+          </article>
+          <article class="compact-card">
+            <span class="icon" aria-hidden="true">ST</span>
+            <h3>Studio apartman</h3>
+            <p>Kompaktna, elegantna opcija za krace boravke i parove.</p>
+            <strong>2 gosta</strong>
+          </article>
+          <article class="compact-card">
+            <span class="icon" aria-hidden="true">BH</span>
+            <h3>Hotel soba</h3>
+            <p>Varijanta za male hotele i boutique objekte s vise kategorija soba.</p>
+            <strong>nocenje + dorucak</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience" id="dozivljaj">
+        <div class="experience-media">
+          <img src="assets/breakfast-terrace.png" alt="Dorucak na terasi s pogledom na more">
+        </div>
+        <div class="experience-copy">
+          <p class="eyebrow">Dozivljaj boravka</p>
+          <h2>Jutra na terasi, miran ritam i usluga koja se pamti.</h2>
+          <p>Predlozak ostavlja prostor za pricu objekta: domaci dorucak, privatne ture, wellness kutak, preporuke domacina ili concierge uslugu.</p>
+          <ul class="feature-list">
+            <li>Privatni bazen ili spa zona</li>
+            <li>Dorucak, wine bar ili room service</li>
+            <li>Digitalni vodic za goste</li>
+            <li>Transfer, izleti i lokalne preporuke</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section amenities-section">
+        <div class="section-heading">
+          <p class="eyebrow">Sadrzaji</p>
+          <h2>Sve sto gost treba vidjeti prije upita.</h2>
+        </div>
+        <div class="amenities-grid">
+          <div><span>PL</span><strong>Bazen</strong><p>Privatna zona za opustanje, lezaljke i vanjski tus.</p></div>
+          <div><span>PK</span><strong>Parking</strong><p>Sigurno parkirno mjesto ukljuceno u cijenu boravka.</p></div>
+          <div><span>WF</span><strong>Wi-Fi</strong><p>Stabilna veza za rad, streaming i planiranje izleta.</p></div>
+          <div><span>AC</span><strong>Klima</strong><p>Ugodan boravak kroz cijelu sezonu.</p></div>
+          <div><span>KT</span><strong>Kuhinja</strong><p>Potpuno opremljen prostor za dulje boravke.</p></div>
+          <div><span>CI</span><strong>Self check-in</strong><p>Fleksibilan dolazak bez cekanja.</p></div>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="galerija" aria-label="Galerija smjestaja">
+        <div class="gallery-copy">
+          <p class="eyebrow">Galerija</p>
+          <h2>Tri jaka vizuala za prvi dojam, spremno za prosirenje.</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="assets/hero-villa.png" alt="Vila s bazenom i pogledom">
+          <img src="assets/suite-interior.png" alt="Interijer apartmana">
+          <img src="assets/breakfast-terrace.png" alt="Terasa za dorucak">
+        </div>
+      </section>
+
+      <section class="section location-section" id="lokacija">
+        <div class="section-copy">
+          <p class="eyebrow">Lokacija</p>
+          <h2>Blizu svega, dovoljno daleko za potpuni mir.</h2>
+          <p class="lead">Ovaj blok se moze prilagoditi obali, otoku, centru grada, planini ili kontinentalnom odmoru. Dodajte stvarnu kartu, udaljenosti i lokalne preporuke.</p>
+        </div>
+        <div class="map-card" aria-label="Primjer karte lokacije">
+          <span>Villa Aurora</span>
+          <strong>Stari grad 3 min</strong>
+          <small>Plaza 500 m &middot; Aerodrom 35 min &middot; Marina 12 min</small>
+        </div>
+      </section>
+
+      <section class="reviews-section">
+        <div class="review">
+          <p>"Sve je bilo tocno kao na slikama, ali osjecaj mira na terasi je ono zbog cega se vracamo."</p>
+          <strong>Marina, Zagreb</strong>
+        </div>
+        <div class="review">
+          <p>"Elegantno, cisto i vrlo jednostavno za dogovor. Direktna rezervacija je prosla bez ikakvog trenja."</p>
+          <strong>Luka, Ljubljana</strong>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <p class="eyebrow">Spremno za prodaju</p>
+        <h2>Pretvorite ovaj predlozak u web za bilo koji premium smjestaj.</h2>
+        <a class="button primary" href="mailto:booking@example.com?subject=Upit%20za%20rezervaciju">Posalji upit</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Villa Aurora</strong>
+        <span>Premium template for villas, apartments and boutique hotels.</span>
+      </div>
+      <nav aria-label="Footer navigacija">
+        <a href="#smjestaj">Smjestaj</a>
+        <a href="#galerija">Galerija</a>
+        <a href="#rezervacija">Rezervacija</a>
+      </nav>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
